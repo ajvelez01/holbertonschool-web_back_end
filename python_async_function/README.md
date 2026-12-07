@@ -11,3 +11,7 @@
 ## 2. Measure the runtime
 
 - `2-measure_runtime.py`: function `measure_time` that returns the total runtime of `wait_n(n, max_delay)` divided by n.
+
+## 3. Tasks
+
+- `3-tasks.py`: function `task_wait_random` that returns an `asyncio.Task` wrapping `wait_random(max_delay)`.
