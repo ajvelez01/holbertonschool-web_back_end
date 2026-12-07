@@ -15,3 +15,7 @@
 ## 3. Tasks
 
 - `3-tasks.py`: function `task_wait_random` that returns an `asyncio.Task` wrapping `wait_random(max_delay)`.
+
+## 4. Tasks with wait_n
+
+- `4-tasks.py`: coroutine `task_wait_n` that spawns n `task_wait_random` tasks and returns their delays in ascending order without using `sort()`.
