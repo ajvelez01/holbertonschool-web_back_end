@@ -7,3 +7,7 @@
 ## 1. Concurrent coroutines
 
 - `1-concurrent_coroutines.py`: coroutine `wait_n` that spawns `wait_random` n times and returns the delays in ascending order without using `sort()`.
+
+## 2. Measure the runtime
+
+- `2-measure_runtime.py`: function `measure_time` that returns the total runtime of `wait_n(n, max_delay)` divided by n.
